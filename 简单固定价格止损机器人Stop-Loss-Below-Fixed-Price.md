@@ -27,6 +27,8 @@ Intervel：	Intervel(second) of checking coin price
 |Intervel|10|Intervel(second) of checking coin price|
 
 
+> Note: CancelPendingOrders has been extracted into `shared/js-spot-utils.js`.
+
 > Source (javascript)
 
 ``` javascript

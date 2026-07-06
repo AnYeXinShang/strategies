@@ -27,6 +27,9 @@ Python版冰山委托-买入
 |LoopInterval|true|价格轮询间隔(秒)|
 
 
+> Note: CancelPendingOrders and the iceberg dispatch logic have been
+> extracted into `shared/py_spot_utils.py`. See `shared/README.md`.
+
 > Source (python)
 
 ``` python

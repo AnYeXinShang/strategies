@@ -28,6 +28,10 @@ Dual Thrust 策略包含完整的图表显示, 图表动态更新，模板引用
 |PeriodShow|500|图表最大显示K线柱数|
 
 
+> Note: Common utility functions (GetPosition, CancelPendingOrders, Trade,
+> Dual Thrust calculation) have been extracted into
+> `shared/py_futures_utils.py`. See `shared/README.md` for documentation.
+
 > Source (python)
 
 ``` python
