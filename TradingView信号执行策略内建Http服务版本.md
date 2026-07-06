@@ -300,6 +300,8 @@ function main() {
     __Serve("http://0.0.0.0:" + port, serverFunc, ipWhiteList, passPhrase)
 
     // 初始化执行的代码
+    // SECURITY WARNING: eval() can execute arbitrary code. Only use trusted initCode values.
+    // Consider using a whitelist of allowed initialization commands instead.
     if (initCode && initCode.length > 0) {
         try {
             Log("执行初始化代码：", initCode)

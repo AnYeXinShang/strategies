@@ -55,8 +55,8 @@ except:
     import urllib.request as urllib2
     from urllib.parse import urlencode
 
-accessKey = '48xxxxxxxxxxxxxxxxxxxxxxxxxxxxde'
-secretKey = '91xxxxxxxxxxxxxxxxxxxxxxxxxxxx84'
+accessKey = ''  # Fill in your FMZ access key (do NOT commit real keys to source control)
+secretKey = ''  # Fill in your FMZ secret key (do NOT commit real keys to source control)
 
 def api(method, *args):
     d = {
@@ -72,7 +72,7 @@ def api(method, *args):
     return json.loads(urllib2.urlopen('https://www.fmz.com/api/v1', urlencode(d).encode('utf-8')).read().decode('utf-8'))
 
 def send_wechat(msg):
-    token = '93xxxxxxxxxxxxxxxxxxxxxxxxxxxx57'  # 前边复制到那个token
+    token = ''  # Fill in your pushplus token (do NOT commit real tokens to source control)
     title = '【Waring】 策略信息'
     content = msg
     template = 'html'
