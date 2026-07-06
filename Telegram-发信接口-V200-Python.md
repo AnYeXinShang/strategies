@@ -68,7 +68,7 @@ Telegram.Send(message=string, chat_id=integer)
 
 try:
     import requests
-except:
+except ImportError:
     print('Requests not installed. Try: pip install requests')
     Log('Requests not installed. Try: pip install requests')
     

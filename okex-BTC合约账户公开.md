@@ -65,10 +65,14 @@ function main() {
                 rate += sdata[k].price * sdata[k].tradeCount
             }
             exchangeRate = rate / count
-        } catch (e) {}
+        } catch (e) {
+            Log('获取汇率失败:', e);
+        }
         try {
             usdprice = GetWebJson("https://www.okex.com/api/v1/future_index.do?symbol=btc_usd").future_index
-        } catch (e) {}
+        } catch (e) {
+            Log('获取BTC价格指数失败:', e);
+        }
         var rmb = accountinfo.Info.info.btc.account_rights * usdprice * exchangeRate
         var startcount = accountinfo.Info.info.btc.account_rights - accountinfo.Info.info.btc.profit_real - accountinfo.Info.info.btc.profit_unreal
 

@@ -21,8 +21,8 @@ def main():
         try:
             urllib2.urlopen("https://quant.la/API/Argus/predict", timeout=15)
             Log("服务正常")
-        except:
-            Log(_D()," 服务异常@")
+        except Exception as e:
+            Log(_D()," 服务异常@", str(e))
         Sleep(10*60*1000)
 
 ```

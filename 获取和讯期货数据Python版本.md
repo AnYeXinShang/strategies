@@ -49,8 +49,8 @@ def hxRecords(instrument,timeFrame=1,size=1,includeLastBar=True,to_df=True):
         resp=url.urlopen(resp)
         resp=resp.read()[1:-2]
         resp=json.loads(resp)['Data']
-    except:
-        print '获取K线时发生错误: 不完整的JSON数据'
+    except (ValueError, KeyError, IOError) as e:
+        print '获取K线时发生错误: 不完整的JSON数据, %s' % str(e)
         return None
     re=[]
     pw=float(resp[4])

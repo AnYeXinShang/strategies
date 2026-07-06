@@ -314,7 +314,7 @@ class BitMEX:
 
         try:
             id = order['orderID']
-        except:
+        except KeyError:
             id = order['clOrdID']
 
         if price is None:
@@ -355,7 +355,7 @@ class BitMEX:
 
         try:
             id = order['orderID']
-        except:
+        except KeyError:
             id = order['clOrdID']
 
         if price is None:

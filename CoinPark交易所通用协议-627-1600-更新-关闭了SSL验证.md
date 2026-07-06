@@ -186,7 +186,7 @@ class MyExchange:
         ret_data = {"data":True}
         try:
             result = raw_data['result'].encode('utf8')
-        except:
+        except (AttributeError, KeyError, UnicodeEncodeError):
             ret_data = {"data":False}
         ret_data['raw'] = raw_data
         return ret_data
