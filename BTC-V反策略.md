@@ -109,7 +109,10 @@ class recServer(object):
                 except error:
                     Log('Send ack error!')
                     
-                req = eval(data)
+                # SECURITY FIX: eval() on network data is a remote code execution vulnerability.
+                # Use json.loads() for safe deserialization instead of eval().
+                import json as _json
+                req = _json.loads(data)
                 Log(req, 'from', addr)
                 trade(req)
         else:

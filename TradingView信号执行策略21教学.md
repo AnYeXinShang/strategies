@@ -316,9 +316,9 @@ function HandleCommand(signal) {
         // 调用FMZ扩展API接口，模拟Trading View的webhook，交互按钮TestSignal发送的消息：{"Flag":"45M103Buy","Exchange":1,"Currency":"BTC_USDT","ContractType":"swap","Price":"10000","Action":"buy","Amount":"0"}
         commandRobot(BaseUrl, FMZ_AccessKey, FMZ_SecretKey, RobotId, signal)
     } else if (signal.indexOf("evalCode") != -1) {
-        var js = signal.split(':', 2)[1]
-        Log("执行调试代码:", js)
-        eval(js)
+        // SECURITY WARNING: eval() on external input is a remote code execution vulnerability.
+        // Only enable this in trusted local debugging environments. Never in production.
+        Log("evalCode 指令已禁用(安全原因),请使用交互控件调试", "#FF0000")
     } else {
         // 处理信号指令
         objSignal = JSON.parse(signal)

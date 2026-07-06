@@ -539,7 +539,7 @@ kontrakt_buyuklugu_short_2 = (indikator_short_sekli == true and not(trend_yonu_o
 
 ////////////_____okx_borsa_ayar__///////////////////
 var ALERTGRP_CRED = "OKX Perpetual-Futures Ayar"
-signalToken = "C3sPzbAmZnMpCDnePJziYTF1QNh/Q/VCHcdHIkPc4LU/0HrMGIv1In3dk3O9yLrbDMjqMHkZClQxSZqIUJpdgg=="//input("", "Signal Token", inline = "11", group = ALERTGRP_CRED)
+signalToken = ""//input("", "Signal Token", inline = "11", group = ALERTGRP_CRED)  // Enter your signal token via the input field (do NOT hardcode secrets)
 OrderType = "market"//input.string("market", "Order Type", options = ["market", "limit"], inline = "21", group = ALERTGRP_CRED)
 OrderPriceOffset = 0//input.float(0, "Order Price Offset", minval = 0, maxval = 100, step = 0.01, inline = "21", group = ALERTGRP_CRED)
 InvestmentType = "percentage_investment"//input.string("margin", "Investment Type", options = ["margin", "contract", "percentage_balance", "percentage_investment"], inline = "31", group = ALERTGRP_CRED)
