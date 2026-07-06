@@ -24,6 +24,8 @@
 |Intervel|6|sleep time (second)|
 
 
+> Note: CancelPendingOrders has been extracted into `shared/js-spot-utils.js`.
+
 > Source (javascript)
 
 ``` javascript

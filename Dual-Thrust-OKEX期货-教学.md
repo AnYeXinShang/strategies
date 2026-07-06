@@ -28,6 +28,10 @@ Dual-Thrust-OKEX期货-教学
 |AmountOP|true|开仓合约张数|
 
 
+> Note: Common utility functions (GetPosition, CancelPendingOrders, Trade,
+> Dual Thrust calculation) have been extracted into
+> `shared/js-futures-utils.js`. See `shared/README.md` for documentation.
+
 > Source (javascript)
 
 ``` javascript

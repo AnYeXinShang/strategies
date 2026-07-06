@@ -40,6 +40,10 @@ Zero
 |PeriodShow|500|图表最大显示K线柱数|
 
 
+> Note: Common utility functions (GetPosition, CancelPendingOrders, Trade,
+> onexit, Dual Thrust calculation) have been extracted into
+> `shared/js-futures-utils.js`. See `shared/README.md` for documentation.
+
 > Source (javascript)
 
 ``` javascript

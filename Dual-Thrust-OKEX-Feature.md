@@ -30,6 +30,10 @@ https://www.quantconnect.com/tutorials/strategy-library/dual-thrust-trading-algo
 |PeriodShow|500|total K-line number to show for chart|
 
 
+> Note: Common utility functions (GetPosition, CancelPendingOrders, Trade,
+> Dual Thrust calculation) have been extracted into
+> `shared/js-futures-utils.js`. See `shared/README.md` for documentation.
+
 > Source (javascript)
 
 ``` javascript

@@ -1,5 +1,12 @@
 ## FMZ - Financial Magic Zone
 
+### Shared Utilities
+
+Common code patterns duplicated across many strategies have been extracted into
+the [`shared/`](shared/) directory. See [`shared/README.md`](shared/README.md)
+for a full catalog of duplicated patterns and reusable utility functions in both
+JavaScript and Python.
+
 #### JavaScript
   - [基于EMA趋势过滤的逐级加仓交易策略-教学](https://www.fmz.com/strategy/492116)
   - [交易终端插件范例](https://www.fmz.com/strategy/187708)
