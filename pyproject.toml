@@ -1,0 +1,19 @@
+[project]
+name = "strategies"
+version = "0.1.0"
+description = "Parser and validator for FMZ strategy markdown files"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+test = ["pytest>=7.0", "pytest-cov>=4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--tb=short -q"
+
+[tool.coverage.run]
+source = ["strategy_parser"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 90
