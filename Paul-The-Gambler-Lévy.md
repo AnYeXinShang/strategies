@@ -137,7 +137,7 @@ def updatePositions():
 
         opened = True
     except KeyError:
-        pass
+        Log('无多仓持仓')
 
     try:
         Short = Positions['Short']['Amount']
@@ -168,7 +168,7 @@ def updatePositions():
 
         opened = True
     except KeyError:
-        pass
+        Log('无空仓持仓')
 
     if not opened:
         Log('还没开仓，随便开个仓位.')

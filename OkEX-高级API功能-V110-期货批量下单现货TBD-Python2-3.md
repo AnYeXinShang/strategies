@@ -236,8 +236,8 @@ class OkEXFuture:
                     res = self.IO("api", "POST", "/api/v1/future_batch_trade.do", params)
                     try:
                         ret+=res['order_info']
-                    except:
-                        pass
+                    except (KeyError, TypeError) as e:
+                        Log('批量下单返回数据异常:', str(e))
                     Log(QUOTES[LANG]['ORDSENT'] % (symbol.upper(),future.upper(),len(batch),COLORS['LAPIS']))
                     batch = []
                     time.sleep(0.3)               # OkEX限制每秒只能进行三个请求
@@ -246,8 +246,8 @@ class OkEXFuture:
             res = self.IO("api", "POST", "/api/v1/future_batch_trade.do", params)
             try:
                 ret+=res['order_info']
-            except:
-                pass
+            except (KeyError, TypeError) as e:
+                Log('批量下单返回数据异常:', str(e))
             Log(QUOTES[LANG]['ORDSENT'] % (symbol.upper(),future.upper(),len(batch),COLORS['LAPIS']))
 
         return ret

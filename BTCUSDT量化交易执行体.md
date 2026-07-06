@@ -81,7 +81,8 @@ def main():
     try:
         acc_api = api.select_acc()
         log(logfilename,'读取本地保存的账户信息'+str(acc_api))
-    except:
+    except (FileNotFoundError, KeyError, ValueError) as e:
+        log(logfilename,'读取本地账户信息失败，使用默认杠杆: '+str(e))
         acc_okex['lever'] = 1
 
 
@@ -134,7 +135,8 @@ def main():
 
     try:
         pos_log_done = int(api.pos_log_done())
-    except:
+    except (ValueError, TypeError) as e:
+        log(logfilename,'pos_log_done转换int失败: '+str(e))
         pos_log_done = api.pos_log_done()
     
     log(logfilename,'pos_log_done:'+str(pos_log_done))

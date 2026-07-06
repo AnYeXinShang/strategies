@@ -34,7 +34,7 @@ try:
     import md5
     import urllib2
     from urllib import urlencode
-except:
+except ImportError:
     import hashlib as md5
     import urllib.request as urllib2
     from urllib.parse import urlencode

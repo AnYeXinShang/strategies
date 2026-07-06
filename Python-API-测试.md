@@ -74,7 +74,7 @@ def main():
                 ret = getattr(exchange, item[0])(*item[1:])
             else:
                 ret = getattr(exchange, item)()
-        except:
+        except Exception:
             ret = traceback.format_exc()
         Log('exchange.%s => %s' % (item, ret))
     

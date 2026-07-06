@@ -103,10 +103,9 @@ class WSSubscription:
         while True:
             try:
                 ws.run_forever()
-            except:
-                pass
-
-        pass
+            except Exception as e:
+                print('WebSocket connection error:', str(e))
+                time.sleep(1)
 
     def incoming(self,ws,message):
         message = zlib.decompress(message, -zlib.MAX_WBITS)
